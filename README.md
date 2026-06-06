@@ -22,6 +22,9 @@ Only these files are needed for the working project:
 face_recognition_advanced.py  # main app
 requirements.txt              # Python dependencies
 README.md                     # setup and usage guide
+FACE_RECOGNITION_GUIDE.md     # deeper technical/user guide
+FACE_RECOGNITION_QUICKSTART.txt # short quick-start notes
+TESTING.md                    # manual test checklist
 .gitignore                    # keeps private/runtime files out of Git
 ```
 
