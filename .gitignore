@@ -1,0 +1,39 @@
+# Runtime data (generated when the app runs)
+face_data/
+*.pkl
+*.db
+attendance_*.csv
+
+# Local notes replaced by README.md for the public repo
+FACE_RECOGNITION_GUIDE.md
+FACE_RECOGNITION_QUICKSTART.txt
+TESTING.md
+
+# Local assistant/editor config
+.claude/
+
+# Installed package files (not source code)
+face_recognition_models/
+face_recognition_models-*.dist-info/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.env/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
